@@ -15,8 +15,6 @@
 ###
 
 <div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/jurryy/jurryy/activity-graph-output/activity-graph.svg?radius=16&theme=tokyo-night&area=false&order=5&custom_title=Contribution%20Graph&hide_border=true&hide_title=false" height="300" alt="activity-graph graph"  />
-  <img src="https://raw.githubusercontent.com/jurryy/jurryy/stats-output/stats.svg?hide_title=true&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=tokyonight&locale=en&hide_border=true&order=1" height="150" alt="stats graph"  />
   <img src="https://streak-stats.demolab.com?user=jurryy&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=5&date_format=M%20j%5B,%20Y%5D&order=3" height="150" alt="streak graph"  />
   <img src="https://raw.githubusercontent.com/jurryy/jurryy/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=tokyonight&hide_border=true&order=2" height="140" alt="languages graph"  />
 </div>
@@ -24,7 +22,6 @@
 ###
 
 <div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/jurryy/jurryy/trophy-output/trophy.svg?theme=tokyonight&column=-1&row=1&margin-w=8&margin-h=8&no-bg=true&no-frame=true&order=4" height="150" alt="trophy graph"  />
 </div>
 
 ###
